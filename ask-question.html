@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ask a Question | Brainly Clone</title>
+<meta name="description" content="Brainly Clone - a learning community to ask questions and share answers.">
+<link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/flat.css">
+</head>
+<body data-page="ask">
+<header id="site-header"></header>
+<main>
+
+<section class="page-banner"><div class="container"><h1>Ask a Question</h1><p>Be specific and clear to get the best answers.</p></div></section>
+<section class="section"><div class="container" style="max-width:780px"><div class="card">
+<div id="formAlert" class="alert"></div>
+<form id="askForm" class="form" novalidate>
+<div><label for="title">Question title *</label><input id="title" name="title" type="text" placeholder="e.g. How do I solve a quadratic equation?"><span class="err"></span></div>
+<div><label for="description">Question description *</label><textarea id="description" name="description" placeholder="Describe what you tried and where you are stuck..."></textarea><span class="err"></span></div>
+<div class="row2"><div><label for="subject">Subject *</label><select id="subject" name="subject"></select><span class="err"></span></div>
+<div><label for="topic">Topic *</label><input id="topic" name="topic" type="text" placeholder="e.g. Algebra"><span class="err"></span></div></div>
+<div><label for="image">Image URL (optional)</label><input id="image" name="image" type="text" placeholder="https://example.com/diagram.png"><span class="err"></span></div>
+<button class="btn btn-green btn-lg" type="submit">Submit Question</button></form></div></div></section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/script.js"></script>
+<script src="js/ai.js"></script>
+</body>
+</html>

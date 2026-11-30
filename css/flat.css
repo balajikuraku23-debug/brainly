@@ -1,0 +1,12 @@
+/* flat.css - advanced flat design: solid colours, crisp borders, subtle elevation. No gradients. */
+:root{--ink:#101828;--line:#e4e9f2;--surface:#ffffff;--canvas:#f5f7fb;--accent:#2d6cdf;--accent-d:#1f4fb0;--shadow-sm:0 1px 2px rgba(16,24,40,.06);--shadow-md:0 6px 16px rgba(16,24,40,.08)}
+body{background:var(--canvas);color:var(--ink);-webkit-font-smoothing:antialiased}
+h1,h2,h3{letter-spacing:-.01em;color:var(--ink)}
+.card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm);border-radius:12px}
+.card:hover{box-shadow:var(--shadow-md);transform:none}
+.btn-primary,.btn-green{box-shadow:none}
+.btn-primary:hover,.btn-green:hover{transform:none;box-shadow:var(--shadow-sm)}
+.page-banner{background:var(--accent)!important;border-bottom:1px solid var(--accent-d)}
+.hero{background:var(--surface)!important;border-bottom:1px solid var(--line)}
+input,textarea,select{border:1px solid #d0d5dd;border-radius:8px}
+input:focus,textarea:focus,select:focus{outline:2px solid #b2ccff;outline-offset:0;border-color:var(--accent)}

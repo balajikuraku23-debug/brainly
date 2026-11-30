@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learn Together | Brainly Clone</title>
+<meta name="description" content="Brainly Clone - a learning community to ask questions and share answers.">
+<link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/flat.css">
+</head>
+<body data-page="home">
+<header id="site-header"></header>
+<main>
+
+<section class="hero"><div class="container"><div>
+  <h1>Learn Together. <em>Achieve More.</em></h1>
+  <p>Ask questions, discover answers, and improve your knowledge with a learning community.</p>
+  <form class="search-big" id="heroSearch"><input id="heroInput" type="text" placeholder="Search any question, e.g. photosynthesis" aria-label="Search questions"><button class="btn btn-primary" type="submit">🔍 Search</button></form>
+  <div class="hero-actions"><a class="btn btn-green btn-lg" href="ask-question.html">＋ Ask Question</a><a class="btn btn-outline btn-lg" href="explore.html">Browse Questions</a></div>
+  <div class="hero-stats"><div><b id="statQ">0</b><span>Questions</span></div><div><b id="statA">0</b><span>Answers</span></div><div><b id="statU">0</b><span>Students</span></div></div>
+</div><img src="assets/images/hero.svg" alt="Students asking and answering questions"></div></section>
+
+<section class="section"><div class="container"><div class="sec-head"><div><h2>Popular Subjects</h2><p class="sub" style="margin:0">Pick a subject and start learning</p></div><a class="link" href="subjects.html">View all subjects →</a></div>
+<div class="grid g-subjects" id="homeSubjects"></div></div></section>
+
+<section class="section" style="padding-top:0"><div class="container two-col"><div>
+  <div class="sec-head"><div><h2>Recently Asked Questions</h2></div><a class="link" href="explore.html">See all →</a></div>
+  <div class="q-list" id="recentList"></div></div>
+  <aside class="side"><div class="card"><h3>🔥 Trending Questions</h3><div id="trendingList"></div></div>
+  <div class="card" style="background:linear-gradient(135deg,#2d6cdf,#22b573);color:#fff"><h3>Stuck on homework?</h3><p style="margin-bottom:14px">Post your question and get help from students.</p><a class="btn btn-block" style="background:#fff;color:#2d6cdf;justify-content:center" href="ask-question.html">Ask Now</a></div></aside></div></section>
+
+<section class="section" style="background:#fff"><div class="container"><h2>Featured Answers</h2><p class="sub">Best answers chosen by the community</p><div class="grid g-3" id="featuredAnswers"></div></div></section>
+
+<section class="section"><div class="container"><div class="sec-head"><div><h2>Top Student Contributors</h2></div><a class="link" href="community.html">Full leaderboard →</a></div><div class="grid g-4" id="topContrib"></div></div></section>
+
+<section class="section steps" id="how" style="background:#fff"><div class="container"><h2 style="text-align:center">How It Works</h2><p class="sub" style="text-align:center">Three simple steps to better grades</p>
+<div class="grid g-3"><div class="card"><div class="step-n">1</div><h3>Ask</h3><p style="color:var(--muted)">Post your question with a subject and topic so the right students can find it.</p></div>
+<div class="card"><div class="step-n">2</div><h3>Get Answers</h3><p style="color:var(--muted)">Classmates reply with step-by-step explanations. Upvote the helpful ones.</p></div>
+<div class="card"><div class="step-n">3</div><h3>Earn Points</h3><p style="color:var(--muted)">Help others to earn points and badges and climb the leaderboard.</p></div></div></div></section>
+
+<section class="section"><div class="container"><h2 style="text-align:center">What Students Say</h2><p class="sub" style="text-align:center">Loved by learners everywhere</p>
+<div class="grid g-3 testi">
+<div class="card"><div class="stars">★★★★★</div><p>"I finally understood quadratic equations after a clear step-by-step answer. It saved my exam prep!"</p><div class="who"><span class="avatar sm" style="background:#2d6cdf">PS</span><strong>Priya S., Class 10</strong></div></div>
+<div class="card"><div class="stars">★★★★★</div><p>"Helping others made me better at coding. The points and badges keep me motivated."</p><div class="who"><span class="avatar sm" style="background:#22b573">RM</span><strong>Rohan M., B.Tech</strong></div></div>
+<div class="card"><div class="stars">★★★★☆</div><p>"Clean design and quick answers. I use it every day for biology revision."</p><div class="who"><span class="avatar sm" style="background:#7c3aed">SR</span><strong>Sneha R., Class 12</strong></div></div>
+</div></div></section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/script.js"></script>
+<script src="js/ai.js"></script>
+</body>
+</html>

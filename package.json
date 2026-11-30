@@ -1,0 +1,9 @@
+{
+  "name": "brainly-clone",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "server": "node --env-file=.env server/index.js"
+  }
+}

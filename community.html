@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community | Brainly Clone</title>
+<meta name="description" content="Brainly Clone - a learning community to ask questions and share answers.">
+<link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/flat.css">
+</head>
+<body data-page="community">
+<header id="site-header"></header>
+<main>
+
+<section class="page-banner"><div class="container"><h1>Community &amp; Leaderboard</h1><p>Celebrate the students who make learning better for everyone.</p></div></section>
+<section class="section"><div class="container"><h2>Top Contributors</h2><p class="sub">Highest total points of all time</p><div class="grid g-4" id="communityTop"></div></div></section>
+<section class="section" style="padding-top:0"><div class="container two-col"><div class="card"><div class="sec-head"><h2 style="font-size:1.3rem">🏆 Leaderboard</h2>
+<div class="pills" id="lbTabs" style="margin:0"><button class="pill" data-tab="weekly">Weekly</button><button class="pill" data-tab="monthly">Monthly</button><button class="pill" data-tab="alltime">All-time</button></div></div><div id="lbBody"></div></div>
+<aside class="side"><div class="card"><h3>⚡ Recent Activity</h3><div id="activityBody"></div></div>
+<div class="card"><h3>🏅 Achievement Badges</h3><div class="badges" style="flex-direction:column;gap:8px"><span class="badge">First Question - ask a question</span><span class="badge">Helper - post an answer</span><span class="badge">Best Answer - get chosen as best</span><span class="badge">Rising Star - reach 100 points</span><span class="badge">Brainiac - reach 500 points</span></div></div></aside></div></section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/script.js"></script>
+<script src="js/ai.js"></script>
+</body>
+</html>
